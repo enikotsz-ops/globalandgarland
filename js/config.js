@@ -1,12 +1,9 @@
-// Fill these in to activate donations and real visitor reviews.
+// Fill these in to activate real visitor reviews.
 // Nothing breaks if they're left blank — the app just shows a
 // graceful "not set up yet" state for that feature.
+// (Donations use the Ko-fi widget embedded directly in index.html.)
 
 export const CONFIG = {
-  // Stripe Dashboard -> Payment Links -> create one -> paste the URL here.
-  // e.g. "https://buy.stripe.com/xxxxxxxx"
-  STRIPE_PAYMENT_LINK: "",
-
   // Supabase project -> Project Settings -> API -> "Project URL".
   // e.g. "https://abcdefghijk.supabase.co"
   SUPABASE_URL: "",

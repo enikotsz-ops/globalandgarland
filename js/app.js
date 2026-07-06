@@ -2,25 +2,9 @@ import { renderDiscover } from "./views/discover.js";
 import { renderDetail } from "./views/detail.js";
 import { renderCompare } from "./views/compare.js";
 import { getCompareIds } from "./utils.js";
-import { CONFIG } from "./config.js";
 
 const appEl = document.getElementById("app");
 const compareBadge = document.getElementById("compare-badge");
-
-function setupDonateLinks() {
-  const links = [document.getElementById("donate-link"), document.getElementById("donate-link-footer")];
-  links.forEach((link) => {
-    if (!link) return;
-    if (CONFIG.STRIPE_PAYMENT_LINK) {
-      link.href = CONFIG.STRIPE_PAYMENT_LINK;
-    } else {
-      link.addEventListener("click", (e) => {
-        e.preventDefault();
-        alert("Donations are coming soon — thanks for wanting to support the project!");
-      });
-    }
-  });
-}
 
 function updateCompareBadge() {
   const count = getCompareIds().length;
@@ -70,6 +54,5 @@ window.addEventListener("hashchange", render);
 window.addEventListener("compare-changed", updateCompareBadge);
 window.addEventListener("DOMContentLoaded", () => {
   updateCompareBadge();
-  setupDonateLinks();
   render();
 });

@@ -15,18 +15,22 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
       <a href="#/" class="flex items-center gap-2 shrink-0">
         <span class="text-2xl">🌍</span>
-        <span class="font-serif text-lg sm:text-xl tracking-tight">Globe &amp; Garland</span>
+        <span class="hidden sm:inline font-serif text-lg sm:text-xl tracking-tight">Globe &amp; Garland</span>
       </a>
       <nav class="flex items-center gap-1 sm:gap-2 text-sm">
-        <a href="#/" data-nav="discover" class="nav-link px-3 py-1.5 rounded-full">Discover</a>
-        <a href="#/compare" data-nav="compare" class="nav-link px-3 py-1.5 rounded-full flex items-center gap-1.5">
+        <a href="#/" data-nav="discover" class="nav-link px-2.5 py-1.5 rounded-full">Discover</a>
+        <a href="#/compare" data-nav="compare" class="nav-link px-2.5 py-1.5 rounded-full flex items-center gap-1.5">
           Compare
           <span id="compare-badge" class="hidden min-w-[1.25rem] h-5 px-1 rounded-full bg-amber-500 text-neutral-950 text-xs font-bold items-center justify-center"></span>
         </a>
-        <a id="donate-link" href="#" target="_blank" rel="noopener"
-          class="ml-1 px-3 py-1.5 rounded-full text-sm font-medium bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25 transition flex items-center gap-1.5">
-          ♥ <span class="hidden sm:inline">Support</span>
+        <a href="https://ko-fi.com/R2O022OXZT" target="_blank" rel="noopener"
+          class="sm:hidden px-2.5 py-1.5 rounded-full text-sm font-medium bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25 transition">
+          ♥
         </a>
+        <span class="hidden sm:inline-block ml-1">
+          <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
+          <script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'R2O022OXZT');kofiwidget2.draw();</script>
+        </span>
       </nav>
     </div>
   </header>
@@ -36,7 +40,7 @@
   <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-10 text-xs text-neutral-500 border-t border-white/10 mt-10">
     Demo app · Flight prices and availability are illustrative estimates, not live quotes · Cultural details are general guides — confirm exact dates and local customs before you travel.
     <br class="hidden sm:block" />
-    <span class="block sm:inline mt-1 sm:mt-0">Enjoying Globe &amp; Garland? <a id="donate-link-footer" href="#" target="_blank" rel="noopener" class="text-rose-400 hover:underline">Support future development ♥</a></span>
+    <span class="block sm:inline mt-1 sm:mt-0">Enjoying Globe &amp; Garland? <a href="https://ko-fi.com/R2O022OXZT" target="_blank" rel="noopener" class="text-rose-400 hover:underline">Support future development ♥</a></span>
   </footer>
 
   <script type="module" src="js/app.js"></script>
