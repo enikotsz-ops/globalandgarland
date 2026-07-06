@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Globe & Garland — Cultural Festival Explorer</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans min-h-screen">
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-neutral-950/80 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+      <a href="#/" class="flex items-center gap-2 shrink-0">
+        <span class="text-2xl">🌍</span>
+        <span class="font-serif text-lg sm:text-xl tracking-tight">Globe &amp; Garland</span>
+      </a>
+      <nav class="flex items-center gap-1 sm:gap-2 text-sm">
+        <a href="#/" data-nav="discover" class="nav-link px-3 py-1.5 rounded-full">Discover</a>
+        <a href="#/compare" data-nav="compare" class="nav-link px-3 py-1.5 rounded-full flex items-center gap-1.5">
+          Compare
+          <span id="compare-badge" class="hidden min-w-[1.25rem] h-5 px-1 rounded-full bg-amber-500 text-neutral-950 text-xs font-bold items-center justify-center"></span>
+        </a>
+        <a id="donate-link" href="#" target="_blank" rel="noopener"
+          class="ml-1 px-3 py-1.5 rounded-full text-sm font-medium bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25 transition flex items-center gap-1.5">
+          ♥ <span class="hidden sm:inline">Support</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8"></main>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-10 text-xs text-neutral-500 border-t border-white/10 mt-10">
+    Demo app · Flight prices and availability are illustrative estimates, not live quotes · Cultural details are general guides — confirm exact dates and local customs before you travel.
+    <br class="hidden sm:block" />
+    <span class="block sm:inline mt-1 sm:mt-0">Enjoying Globe &amp; Garland? <a id="donate-link-footer" href="#" target="_blank" rel="noopener" class="text-rose-400 hover:underline">Support future development ♥</a></span>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

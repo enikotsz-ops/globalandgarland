@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static-server",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "--directory", "/Users/enikotarkany-szucs/cultural-events-app", "8420"],
+      "port": 8420
+    }
+  ]
+}
