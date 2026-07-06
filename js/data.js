@@ -1654,6 +1654,655 @@ export const EVENTS = [
       { author: "Grace O.", rating: 4, year: 2018, comment: "Check local news closer to your dates — durbar plans have changed or been scaled back on short notice in recent years." },
     ],
   },
+
+  {
+    "id": "gion-matsuri",
+    "name": "Gion Matsuri",
+    "shortName": "Gion Matsuri",
+    "city": "Kyoto",
+    "country": "Japan",
+    "continent": "Asia",
+    "category": "Shinto Festival",
+    "categoryIcon": "🏮",
+    "gradient": "from-amber-500 via-orange-600 to-rose-700",
+    "dateLabel": "Jul 1 – Jul 31, 2027 (Yamaboko Junko processions Jul 17 & 24)",
+    "months": [7],
+    "durationDays": 31,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$",
+    "bestFor": ["Traditional culture", "Parades", "Photography", "History"],
+    "description": "A month-long Shinto festival culminating in two grand processions of towering, hand-built wooden floats (yamaboko) through downtown Kyoto, each hung with tapestries, lanterns, and hand-carved ornaments. In the evenings before each parade, the Yoiyama street parties close central streets to traffic and fill them with food stalls, lantern-lit floats, and the drone of gion-bayashi flute-and-drum music.",
+    "significance": "Dating back to 869 CE, the festival began as a purification ritual to appease the god of plagues during an epidemic, with 66 ceremonial halberds representing Japan's provinces paraded to Yasaka Shrine. The float-building tradition — floats are assembled without nails using centuries-old joinery and rope techniques — is recognized as a UNESCO Intangible Cultural Heritage practice and is maintained today by neighborhood associations that treat their float as a civic duty passed down through generations.",
+    "highlights": [
+      "Yamaboko Junko — two processions of soaring, tapestry-draped floats on Jul 17 and Jul 24",
+      "Yoiyama evenings — car-free streets packed with food stalls and illuminated floats",
+      "Float assembly viewing — watching crews build multi-ton floats without a single nail"
+    ],
+    "tips": [
+      "Arrive at the Yoiyama evenings (Jul 14–16 and 21–23) early — the best food stalls and float viewing spots fill up by early evening.",
+      "Book Kyoto accommodation months ahead; July is peak season and prices climb sharply festival week.",
+      "Wear a yukata if you like, but bring comfortable shoes — you'll be standing and walking for hours in summer heat and humidity."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Gion_Matsuri_J09_060.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Haruto S.", "rating": 5, "year": 2025, "comment": "The Yoiyama nights are actually more fun than the parade itself — food stalls, lanterns, and the whole neighborhood out celebrating." },
+      { "author": "Claire B.", "rating": 5, "year": 2024, "comment": "Watching the float crews assemble a multi-ton structure with just rope and wood joints was mesmerizing. Go a few days before the parade to see it." },
+      { "author": "Minji P.", "rating": 4, "year": 2024, "comment": "Extremely hot and humid in July — bring water and a hand fan, everyone else has one for a reason." },
+      { "author": "Owen T.", "rating": 4, "year": 2023, "comment": "The Jul 24 parade is smaller and much less crowded than the 17th, and still spectacular if you want to avoid the worst crowds." }
+    ]
+  },
+  {
+    "id": "nebuta-matsuri",
+    "name": "Nebuta Matsuri",
+    "shortName": "Nebuta Matsuri",
+    "city": "Aomori",
+    "country": "Japan",
+    "continent": "Asia",
+    "category": "Lantern Festival",
+    "categoryIcon": "🏯",
+    "gradient": "from-rose-600 via-red-600 to-amber-500",
+    "dateLabel": "Aug 2 – Aug 7, 2026",
+    "months": [8],
+    "durationDays": 6,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$",
+    "bestFor": ["Nighttime spectacle", "Parades", "Music & dance", "Photography"],
+    "description": "Giant illuminated floats depicting fierce warriors, gods, and kabuki figures — some over 9 meters wide, built from wire frames and hand-painted washi paper lit from within — are hauled through Aomori's streets each night while thousands of haneto dancers in bell-covered costumes leap and chant alongside them. The final day sees a daytime procession followed by floats paraded on boats in the harbor and a large fireworks display.",
+    "significance": "The festival's origins are debated, tracing either to a Tanabata-linked custom of floating lanterns to carry away sleepiness and impurity before the harvest, or to torches once used to lure enemies in local legend. The float-building craft is a highly specialized, celebrated art form in Aomori, with top nebuta masters gaining local celebrity status, and the festival remains one of Japan's three great Tohoku summer festivals.",
+    "highlights": [
+      "Illuminated warrior floats — massive paper lanterns glowing from within as they roll through the streets",
+      "Haneto dancers — anyone can join in rented bell-costumes and dance alongside the floats",
+      "Final day harbor parade and fireworks — floats afloat on boats followed by a fireworks finale"
+    ],
+    "tips": [
+      "Rent a haneto dancer costume in town if you want to join the parade — it's open to visitors, not just locals.",
+      "Reserve paid roadside seating in advance for the best unobstructed views; free viewing areas fill up hours before the parade starts.",
+      "Aomori's hotels book out fast for festival week — pair this trip with nearby Hirosaki or Morioka if you book late."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aomori,_Nebuta-matsuri_12.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Kenji M.", "rating": 5, "year": 2025, "comment": "Renting a haneto costume and dancing in the parade itself was the highlight of my whole Japan trip." },
+      { "author": "Priya N.", "rating": 5, "year": 2024, "comment": "The floats are so much bigger and more detailed in person than in photos — the warrior faces are incredible up close." },
+      { "author": "Dan F.", "rating": 4, "year": 2024, "comment": "Book seats ahead of time. We stood for two hours and still had a partial view over the crowd." },
+      { "author": "Aya K.", "rating": 4, "year": 2023, "comment": "Go on the last day if you can — the daytime parade plus fireworks over the harbor is a great combo." }
+    ]
+  },
+  {
+    "id": "sapporo-snow-festival",
+    "name": "Sapporo Snow Festival",
+    "shortName": "Snow Festival",
+    "city": "Sapporo",
+    "country": "Japan",
+    "continent": "Asia",
+    "category": "Winter Festival",
+    "categoryIcon": "❄️",
+    "gradient": "from-sky-500 via-cyan-600 to-blue-700",
+    "dateLabel": "Feb 4 – Feb 11, 2027",
+    "months": [2],
+    "durationDays": 8,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$",
+    "bestFor": ["Snow & ice art", "Photography", "Family-friendly", "Winter scenery"],
+    "description": "Odori Park transforms into a 1.5-kilometer gallery of massive snow sculptures — some over 15 meters tall — ranging from replicas of famous landmarks to pop-culture characters, lit up after dark with colored projections. A second site, Susukino, specializes in intricately carved ice sculptures, while the Tsudome dome offers snow slides and hands-on activities for families.",
+    "significance": "What began in 1950 as a small event where local students built six snow statues in Odori Park has grown into one of Japan's largest winter events, now involving the Japan Self-Defense Forces, who build some of the largest sculptures as a long-running tradition. It showcases Hokkaido's identity as a snow country and has become a major driver of winter tourism to northern Japan.",
+    "highlights": [
+      "Odori Park's giant snow sculptures — building-sized snow art illuminated nightly",
+      "Susukino ice sculptures — delicate hand-carved ice art in the entertainment district",
+      "Tsudome dome — snow slides and activities aimed at kids and families"
+    ],
+    "tips": [
+      "Dress for serious cold — Sapporo in February often sees temperatures well below freezing, especially after dark.",
+      "Visit Odori Park sculptures both during the day (for detail) and at night (for the illumination) if you have time.",
+      "Book hotels early — this is peak winter season in Sapporo and rooms sell out months ahead."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Odori_Park_Sapporo.JPG", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Yuki H.", "rating": 5, "year": 2025, "comment": "The scale of the main Odori Park sculptures has to be seen in person — photos don't do the size justice." },
+      { "author": "Marco V.", "rating": 5, "year": 2024, "comment": "Susukino's ice sculptures at night, lit up with colored lights, were even more impressive to me than the snow ones." },
+      { "author": "Grace L.", "rating": 4, "year": 2024, "comment": "Bring proper winter boots — the paths get icy and crowded, and you'll be walking the length of the whole park." },
+      { "author": "Tomás R.", "rating": 4, "year": 2023, "comment": "Combine it with a day trip to Otaru for canal views — easy add-on by train and much less crowded." }
+    ]
+  },
+  {
+    "id": "boryeong-mud-festival",
+    "name": "Boryeong Mud Festival",
+    "shortName": "Mud Festival",
+    "city": "Boryeong",
+    "country": "South Korea",
+    "continent": "Asia",
+    "category": "Beach Festival",
+    "categoryIcon": "🟤",
+    "gradient": "from-amber-600 via-orange-500 to-yellow-600",
+    "dateLabel": "Jul 24 – Aug 9, 2026",
+    "months": [7, 8],
+    "durationDays": 17,
+    "crowdLevel": "Extreme",
+    "costLevel": "$",
+    "bestFor": ["Nightlife", "Group travel", "Beach fun", "Foreigner-friendly"],
+    "description": "Daecheon Beach becomes a giant open-air mud playground: mud pools, mud wrestling rings, mud slides, and a mud-slathered obstacle course draw crowds who spend the day getting completely covered in Boryeong's mineral-rich gray mud, then rinse off in the ocean. Nights bring beach concerts, fireworks, and DJ sets that run past midnight.",
+    "significance": "Launched in 1998 by the local government as a marketing campaign for Boryeong's mud-based cosmetics industry, the festival has grown into Korea's most internationally attended event, with roughly a third of visitors coming from abroad. It's a rare Korean festival built explicitly around uninhibited, silly fun rather than tradition — a deliberate contrast to the country's more formal cultural events.",
+    "highlights": [
+      "Mud pools and wrestling rings — get covered head to toe in Boryeong's signature mud",
+      "Mud slides and obstacle courses — giant inflatable slides ending in mud pits",
+      "Beach concerts and fireworks — nightly DJ sets and live shows on Daecheon Beach"
+    ],
+    "tips": [
+      "Wear clothes and shoes you don't mind ruining — mud stains and sandals get lost in the pools constantly.",
+      "Take the KTX or an express bus from Seoul; Boryeong is about 2 hours away and buses/trains get packed on weekends.",
+      "Bring a waterproof phone case or leave your phone at your accommodation — this event is genuinely messy."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korea-Boryeong_Mud_Festival-18.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Jake W.", "rating": 5, "year": 2025, "comment": "Easily the most fun, least serious festival I've been to in Asia — just pure silliness with strangers in a mud pit." },
+      { "author": "Soo-ah K.", "rating": 4, "year": 2024, "comment": "Go on a weekday if you can. Weekends get absolutely packed with both locals and tourists." },
+      { "author": "Ben O.", "rating": 5, "year": 2024, "comment": "Great for groups — book a guesthouse near the beach so you can rinse off and change without a long walk." },
+      { "author": "Camille D.", "rating": 4, "year": 2023, "comment": "Cheap fun compared to other Korea trips — entry to the mud zones was inexpensive, just budget for lodging near the beach." }
+    ]
+  },
+  {
+    "id": "buddhas-birthday-korea",
+    "name": "Buddha's Birthday Lantern Festival (Yeondeunghoe)",
+    "shortName": "Lotus Lantern Festival",
+    "city": "Seoul",
+    "country": "South Korea",
+    "continent": "Asia",
+    "category": "Buddhist Festival",
+    "categoryIcon": "🪷",
+    "gradient": "from-pink-400 via-rose-500 to-purple-600",
+    "dateLabel": "May 13, 2027 (lantern parade typically the weekend before; lunar calendar, date shifts yearly)",
+    "months": [5],
+    "durationDays": 2,
+    "crowdLevel": "High",
+    "costLevel": "$",
+    "bestFor": ["Sacred tradition", "Lantern parade", "Photography", "Family-friendly"],
+    "description": "Thousands of hand-made lotus lanterns turn Seoul's Jongno district into a river of light as a parade of monks, temple groups, and ordinary citizens carries them roughly 3.5 kilometers from Dongdaemun to Jogyesa Temple. In the days around it, Jogyesa and temples across the country host lantern-making workshops, free vegetarian meals, and templestay programs open to visitors of any faith.",
+    "significance": "Yeondeunghoe traces back over 1,200 years to the Silla-dynasty Palgwanhoe rite and is one of Korea's oldest continuously observed Buddhist traditions, marking the birth of Siddhartha Gautama. Recognized as UNESCO Intangible Cultural Heritage in 2020, it is treated as a living devotional practice — the lanterns symbolize dispelling ignorance and lighting the path to enlightenment, not simply festival decoration.",
+    "highlights": [
+      "Jongno lantern parade — thousands of illuminated lotus lanterns moving through central Seoul at night",
+      "Jogyesa Temple grounds — elaborate lantern displays and street festival stalls",
+      "Free lantern-making workshops and vegetarian temple food open to visitors"
+    ],
+    "tips": [
+      "Check the exact parade date each year — it follows the lunar calendar and is usually held on the weekend before Buddha's Birthday itself.",
+      "Dress and behave respectfully inside temple grounds — this is an active religious site, not just a photo backdrop.",
+      "Arrive early to the parade route near Jogyesa; the closer streets fill in fast once the lanterns start moving."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jogyesa_Lotus_Lantern_Festival.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Eun-ji L.", "rating": 5, "year": 2025, "comment": "The parade at night is stunning — the whole street glows with lanterns and the chanting adds a really moving atmosphere." },
+      { "author": "Felix G.", "rating": 5, "year": 2024, "comment": "Made a lantern myself at a Jogyesa workshop the day before — small thing but made the parade feel personal." },
+      { "author": "Nari S.", "rating": 4, "year": 2024, "comment": "Very crowded near the temple itself, but the parade route further back was easier to watch comfortably." },
+      { "author": "Ravi T.", "rating": 4, "year": 2023, "comment": "Worth remembering this is a religious event first — locals around us were genuinely devout, not just there for photos." }
+    ]
+  },
+  {
+    "id": "tet-vietnam",
+    "name": "Tết (Vietnamese Lunar New Year)",
+    "shortName": "Tết",
+    "city": "Hanoi & Ho Chi Minh City",
+    "country": "Vietnam",
+    "continent": "Asia",
+    "category": "New Year Festival",
+    "categoryIcon": "🧧",
+    "gradient": "from-red-600 via-rose-600 to-amber-500",
+    "dateLabel": "Feb 6, 2027 (public holiday period Feb 3–11, 2027)",
+    "months": [1, 2],
+    "durationDays": 9,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$",
+    "bestFor": ["Cultural immersion", "Family traditions", "Food", "Fireworks"],
+    "description": "Vietnam's most important holiday sees streets decked in red and gold, markets overflowing with kumquat trees and peach or apricot blossom branches, and families gathering for reunions, ancestral altar offerings, and lucky-money envelopes for children. Fireworks mark midnight on New Year's Eve, followed by days of visiting relatives, temple visits, and near-total shutdown of everyday businesses.",
+    "significance": "Tết Nguyên Đán marks the lunar new year and blends Confucian ancestor veneration, Buddhist temple traditions, and folk beliefs about welcoming luck and prosperity for the year ahead. Many rituals — cleaning the house before Tết, avoiding certain actions or words on the first days, and honoring the Kitchen God who reports to heaven beforehand — reflect centuries-old beliefs that the new year's opening days set the tone for the rest of it.",
+    "highlights": [
+      "Flower markets — streets filled with kumquat trees and peach/apricot blossom branches before New Year's Eve",
+      "Family reunion meals and ancestral altar offerings on New Year's Eve and Day",
+      "Lì xì lucky money — red envelopes given to children and elders as blessings"
+    ],
+    "tips": [
+      "Expect many restaurants, shops, and transport services to close for several days — book accommodation and transport around Tết with this in mind.",
+      "Domestic flights and trains sell out weeks ahead as Vietnamese travel home for reunions — book well in advance if traveling during this window.",
+      "If invited into a Vietnamese home, bring a small gift and avoid discussing bad luck, death, or conflict during the visit — first-day conversations are taken seriously as omens."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A0nh_hoa_mai_gi%E1%BA%A3_d%C3%B9ng_%C4%91%E1%BB%83_ch%E1%BA%BF_t%C3%A1c_c%C3%A2y_mai_tr%C6%B0ng_T%E1%BA%BFt.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Linh T.", "rating": 5, "year": 2025, "comment": "Being invited to a family's Tết meal was the most memorable travel experience I've had — so much warmth and ceremony around simple food." },
+      { "author": "Marcus P.", "rating": 4, "year": 2024, "comment": "Half the city shuts down, which surprised us — plan for that instead of fighting it, and enjoy the quiet, decorated streets instead." },
+      { "author": "Anh D.", "rating": 5, "year": 2024, "comment": "The flower markets a few days before New Year's Eve are gorgeous and a great, low-key way to feel the excitement building." },
+      { "author": "Sofia R.", "rating": 4, "year": 2023, "comment": "Book trains way ahead — we didn't and ended up paying a lot more for a flight instead to get between cities." }
+    ]
+  },
+  {
+    "id": "nyepi-bali",
+    "name": "Nyepi (Balinese Day of Silence)",
+    "shortName": "Nyepi",
+    "city": "Denpasar & island-wide",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "category": "Day of Silence",
+    "categoryIcon": "🕯️",
+    "gradient": "from-indigo-700 via-violet-800 to-slate-900",
+    "dateLabel": "Mar 8, 2027 (Ogoh-ogoh parades the evening before, Mar 7)",
+    "months": [3],
+    "durationDays": 2,
+    "crowdLevel": "Medium",
+    "costLevel": "$$",
+    "bestFor": ["Unique cultural experience", "Reflection", "Off-the-beaten-path", "Spectacle"],
+    "description": "On the night before Nyepi, villages across Bali parade huge, grotesque papier-mâché demon effigies called ogoh-ogoh through the streets to noisy gamelan music, then burn or destroy them to drive out evil spirits. The next day, the entire island goes completely silent for 24 hours: no lights, no travel, no work, and even the airport shuts down, leaving streets empty and skies dark.",
+    "significance": "Nyepi marks the Balinese Hindu Saka new year and is built around the principle of catur brata penyepian — four restrictions on fire/light, activity, travel, and entertainment — meant to convince evil spirits the island is uninhabited so they move on, while also giving people a day of self-reflection. It is one of the only festivals in the world observed through total, island-wide cessation of daily life rather than public celebration.",
+    "highlights": [
+      "Ogoh-ogoh parades — dramatic demon effigies paraded and burned the night before Nyepi",
+      "The Day of Silence itself — an entire island with no traffic, lights, or noise for 24 hours",
+      "Stargazing — with zero light pollution, Nyepi night offers some of the clearest skies in Bali"
+    ],
+    "tips": [
+      "Foreign visitors must observe Nyepi too — hotels are allowed to keep guests fed but you cannot leave your accommodation or make noise outside.",
+      "Book accommodation with a view or rooftop if you want to experience the total darkness and silence as a highlight, not an inconvenience.",
+      "The airport closes entirely for the day — plan flights in/out of Bali around Nyepi with a buffer of at least a day."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ogoh-Ogoh_2018.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Wayan S.", "rating": 5, "year": 2025, "comment": "The silence itself is the experience — no cars, no lights, just stars and the sound of the ocean. Unlike anything else I've done while traveling." },
+      { "author": "Holly J.", "rating": 5, "year": 2024, "comment": "Watching the ogoh-ogoh parade the night before was incredible — the effigies are huge and genuinely creepy, then they set them alight." },
+      { "author": "Adam K.", "rating": 4, "year": 2024, "comment": "Make sure you're not flying that day — we didn't realize the airport actually closes and had to shift our whole itinerary." },
+      { "author": "Nia P.", "rating": 4, "year": 2023, "comment": "Stock up on snacks the day before since literally nothing is open and you can't leave your hotel or villa grounds." }
+    ]
+  },
+  {
+    "id": "toraja-funeral",
+    "name": "Rambu Solo (Toraja Funeral Ceremony)",
+    "shortName": "Toraja Funeral",
+    "city": "Tana Toraja",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "category": "Sacred Funeral Rite",
+    "categoryIcon": "🐃",
+    "gradient": "from-slate-700 via-stone-700 to-amber-800",
+    "dateLabel": "No fixed date — held year-round, most commonly clustered June–September after the rice harvest",
+    "months": [6, 7, 8, 9],
+    "durationDays": 5,
+    "crowdLevel": "Low",
+    "costLevel": "$$",
+    "bestFor": ["Cultural immersion", "Off-the-beaten-path", "Anthropology", "Respectful observation"],
+    "description": "Rambu Solo is an elaborate, days-long funeral ceremony in which the deceased — often kept embalmed at home for months or years until the family can afford the rite — is finally honored with buffalo and pig sacrifices, processions, ritual dance, and feasting before burial in a cliffside grave or hanging tomb. Effigies called tau-tau, carved to resemble the deceased, are placed at balconies overlooking the burial site to watch over descendants.",
+    "significance": "Rooted in the indigenous Aluk To Dolo belief system (later blended with Christianity, which most Toraja now practice), the ceremony reflects a worldview in which death is a gradual transition rather than a single event, and the sacrifice of water buffalo is believed to provide the soul's vehicle to the afterlife. These are genuine, often costly family rites — not staged performances — and outside visitors typically attend only with a local guide's introduction and the family's welcome.",
+    "highlights": [
+      "Buffalo sacrifice ceremonies — a central, symbolically vital part of ensuring the soul's passage",
+      "Cliffside and hanging graves — burial sites carved into rock faces, watched over by tau-tau effigies",
+      "Processional dances and communal feasting spanning several days of ceremony"
+    ],
+    "tips": [
+      "Go only with a reputable local guide who has a genuine invitation or established relationship with a family — do not turn up uninvited to a private family ceremony.",
+      "This is a real funeral, not a tourist show — dress modestly, ask before photographing sacrifices or grieving family members, and follow your guide's lead on where you may stand.",
+      "Bring a small gift of cigarettes, betel nut, or sugar as is customary for guests attending, and expect to witness animal sacrifice, which can be intense for unprepared visitors."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tau-Tau_Toraja.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Bram H.", "rating": 5, "year": 2025, "comment": "Deeply moving to witness, and our guide made sure we understood the etiquette beforehand so we never felt like we were intruding." },
+      { "author": "Els V.", "rating": 4, "year": 2024, "comment": "The buffalo sacrifice is intense to watch — go in prepared for that, it's a real and important part of the family's grieving process." },
+      { "author": "Yusuf A.", "rating": 5, "year": 2024, "comment": "Nothing like this exists anywhere else. The tau-tau effigies watching over the cliffside graves were unforgettable." },
+      { "author": "Grace M.", "rating": 4, "year": 2023, "comment": "Book through a Toraja-based guide rather than a generic tour company — they have the actual relationships with families that make this respectful to attend." }
+    ]
+  },
+  {
+    "id": "sinulog",
+    "name": "Sinulog Festival",
+    "shortName": "Sinulog",
+    "city": "Cebu City",
+    "country": "Philippines",
+    "continent": "Asia",
+    "category": "Religious Street Festival",
+    "categoryIcon": "🙏",
+    "gradient": "from-red-600 via-amber-500 to-yellow-500",
+    "dateLabel": "Jan 17, 2027 (third Sunday of January)",
+    "months": [1],
+    "durationDays": 9,
+    "crowdLevel": "Extreme",
+    "costLevel": "$",
+    "bestFor": ["Parades", "Music & dance", "Religious devotion", "Street food"],
+    "description": "Cebu's biggest festival centers on a massive street parade of contingents in vivid tribal and Spanish-colonial-inspired costumes performing the sinulog — a two-steps-forward, one-step-back dance — to pounding drums, accompanied by floats honoring the Santo Niño (Christ Child). The Grand Parade on the final Sunday draws enormous crowds along the route, with street parties and fireworks continuing well into the night.",
+    "significance": "The festival honors the Santo Niño de Cebu, a statue gifted by Ferdinand Magellan in 1521 that is credited in local devotion with surviving fires and disasters over the centuries, making it the oldest religious relic in the Philippines. Sinulog blends pre-Hispanic ritual dance with Catholic devotion introduced during Spanish colonization, and is preceded by a solemn nine-day novena and a fluvial (river/sea) procession carrying the icon before the exuberant Grand Parade.",
+    "highlights": [
+      "Grand Parade — thousands of dancers in elaborate costume performing the sinulog dance through Cebu's streets",
+      "Fluvial procession — the Santo Niño icon carried by boat along the Cebu coastline",
+      "Street parties and fireworks across downtown Cebu on parade night"
+    ],
+    "tips": [
+      "Book Cebu hotels many months ahead — this is one of the most-attended festivals in the Philippines and rooms/flights sell out early.",
+      "Wear light, comfortable clothing and expect extreme heat and crowd density along the parade route.",
+      "Keep valuables minimal and secure — the crowds are dense and pickpocketing is a known risk during the Grand Parade."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viva_for_Ni%C3%B1o.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Mikaela R.", "rating": 5, "year": 2025, "comment": "The energy of the Grand Parade is unreal — drums, costumes, and the whole city dancing in the streets together." },
+      { "author": "Josh T.", "rating": 4, "year": 2024, "comment": "Get to your viewing spot early on parade day; by mid-morning the sidewalks are already packed shoulder to shoulder." },
+      { "author": "Ana C.", "rating": 5, "year": 2024, "comment": "Loved seeing the religious side too — the novena masses and fluvial procession before the parade gave real context to the celebration." },
+      { "author": "Liam K.", "rating": 4, "year": 2023, "comment": "Incredibly hot and crowded but worth it — bring sun protection and drink lots of water throughout the day." }
+    ]
+  },
+  {
+    "id": "ati-atihan",
+    "name": "Ati-Atihan Festival",
+    "shortName": "Ati-Atihan",
+    "city": "Kalibo",
+    "country": "Philippines",
+    "continent": "Asia",
+    "category": "Religious Street Festival",
+    "categoryIcon": "🥁",
+    "gradient": "from-orange-600 via-red-600 to-rose-700",
+    "dateLabel": "Jan 17, 2027 (third Sunday of January; festivities run the preceding week)",
+    "months": [1],
+    "durationDays": 9,
+    "crowdLevel": "Extreme",
+    "costLevel": "$",
+    "bestFor": ["Parades", "Music & dance", "Street festival", "Religious devotion"],
+    "description": "Known as the \"Mother of All Philippine Festivals,\" Ati-Atihan fills Kalibo's streets with tribal drumming, chanting of \"Hala Bira!\", and revelers with faces and bodies painted black in tribute to the indigenous Ati people, dancing in wild, unchoreographed street processions for days leading up to the final Sunday. Unlike more rehearsed parades, much of Ati-Atihan is participatory — visitors are welcome to join the drumming and dancing crowds directly.",
+    "significance": "The festival's roots are said to combine a 13th-century peace pact and gift exchange between Bornean settlers (Malay datus) and the indigenous Ati people, later fused with Catholic devotion to the Santo Niño after Spanish colonization. Blackened faces are traditionally meant to honor and imitate the dark-skinned Ati, and the loud, chaotic, everyone-joins-in atmosphere reflects its folk roots more than the more structured Sinulog in nearby Cebu.",
+    "highlights": [
+      "Street tribal dancing — anyone can join drum-led processions through Kalibo",
+      "Blackened-face tribal costume tradition honoring the indigenous Ati people",
+      "Nightly street parties building to the final Sunday's biggest procession"
+    ],
+    "tips": [
+      "Kalibo is smaller and less set up for mass tourism than Cebu — book accommodation early since options are limited relative to demand.",
+      "Expect to get pulled into the dancing and possibly painted — wear clothes you don't mind getting messy.",
+      "Bring cash in small bills; many street vendors and informal stalls won't take cards."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Woman_At_The_Kalibo_Ati-Atihan_Festival,_Philippines.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Carlo D.", "rating": 5, "year": 2025, "comment": "So much more participatory than I expected — within ten minutes we were painted and dancing alongside a drum group." },
+      { "author": "Meg S.", "rating": 4, "year": 2024, "comment": "Rawer and less polished than Sinulog, which I actually preferred — feels like a genuine community party, not a staged show." },
+      { "author": "Ronnie P.", "rating": 5, "year": 2024, "comment": "Kalibo gets extremely packed for such a small town during festival week — book your room months ahead." },
+      { "author": "Isabelle F.", "rating": 4, "year": 2023, "comment": "Great energy but very loud and chaotic — not for anyone who dislikes big, dense crowds pressing in from all sides." }
+    ]
+  },
+  {
+    "id": "esala-perahera",
+    "name": "Esala Perahera",
+    "shortName": "Esala Perahera",
+    "city": "Kandy",
+    "country": "Sri Lanka",
+    "continent": "Asia",
+    "category": "Buddhist Relic Procession",
+    "categoryIcon": "🐘",
+    "gradient": "from-amber-600 via-orange-700 to-red-800",
+    "dateLabel": "Aug 18 – Aug 28, 2026 (culminates on the Nikini Poya full moon, Aug 27)",
+    "months": [7, 8],
+    "durationDays": 10,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$$",
+    "bestFor": ["Sacred procession", "Elephants", "Traditional dance", "Photography"],
+    "description": "Over ten increasingly grand nights, dozens of caparisoned elephants — including a lead tusker bearing a gold casket said to hold a replica of the Buddha's tooth relic — parade through torch-lit Kandy streets alongside Kandyan drummers, fire-dancers, whip-crackers, and traditional dancers in elaborate dress. The processions grow larger each night, climaxing in the Randoli Perahera on the final evenings.",
+    "significance": "Believed to merge an ancient agricultural rite invoking rain for the harvest with the centuries-old procession of the Buddha's tooth relic, enshrined at Kandy's Temple of the Tooth since the 16th century and considered Sri Lanka's most venerated Buddhist treasure. The perahera is both a display of royal-era pageantry and a living act of devotion, timed to conclude on the Nikini Poya full moon.",
+    "highlights": [
+      "Maha Randoli procession — the grandest, most elaborate finale parade",
+      "Caparisoned elephants, including the tusker bearing the sacred relic casket",
+      "Kandyan dancers, fire-whip crackers, and drummers performing along the route"
+    ],
+    "tips": [
+      "This is a sacred Buddhist event, not just a spectacle — dress modestly and avoid disruptive behavior along the procession route.",
+      "Book official council-sanctioned seating or arrive several hours early for a curbside spot on the final two or three nights; earlier nights are far less crowded.",
+      "Watch for scalpers selling inflated tickets — book seating through the municipal council or a reputable operator instead."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esala_Perahera_Kandy.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Nadeeka W.", "rating": 5, "year": 2025, "comment": "The final night's procession is overwhelming in the best way — elephants, fire, drums, and thousands of us packed onto the sidewalks." },
+      { "author": "Tom H.", "rating": 4, "year": 2024, "comment": "Go to one of the earlier nights if crowds worry you — still beautiful and dramatically less packed than the finale." },
+      { "author": "Fatima Z.", "rating": 5, "year": 2024, "comment": "Booked an official balcony seat through our hotel and it was worth every cent for the comfort alone." },
+      { "author": "Chris L.", "rating": 4, "year": 2023, "comment": "Be careful with private ticket resellers — we were quoted wildly different prices for the same seats depending on who we asked." }
+    ]
+  },
+  {
+    "id": "bisket-jatra",
+    "name": "Bisket Jatra",
+    "shortName": "Bisket Jatra",
+    "city": "Bhaktapur",
+    "country": "Nepal",
+    "continent": "Asia",
+    "category": "New Year Festival",
+    "categoryIcon": "🛞",
+    "gradient": "from-red-600 via-orange-600 to-amber-500",
+    "dateLabel": "Mid-April 2027 (exact dates set closer to the time; 2026 ran Apr 10–18)",
+    "months": [4],
+    "durationDays": 9,
+    "crowdLevel": "High",
+    "costLevel": "$",
+    "bestFor": ["Traditional culture", "New Year celebration", "Photography", "Local ritual"],
+    "description": "Bhaktapur's ancient Newar streets host a dramatic tug-of-war as two halves of the city pull a massive wooden chariot carrying the deity Bhairava back and forth, followed by the raising — and next-day toppling — of a towering wooden pole (lingo) in Taumadhi Square to mark the Nepali New Year. Masked dancers, deity processions, and communal celebration fill the medieval squares throughout the week.",
+    "significance": "The festival's name derives from a legend of a princess whose bridegrooms all died on their wedding night from serpents, until a brave prince stayed awake and killed the serpents, breaking the curse — the celebration marks that triumph over death. Over centuries under the Malla dynasty it merged with Bhairava worship and chariot traditions, becoming Bhaktapur's most important New Year rite, tied to the solar Bikram Sambat calendar.",
+    "highlights": [
+      "Bhairava chariot tug-of-war between the two halves of Bhaktapur",
+      "Raising and dramatic toppling of the towering lingo pole in Taumadhi Square",
+      "Street processions of masked dancers and deity idols through the old city"
+    ],
+    "tips": [
+      "Watch the pole-raising and chariot pull from elevated vantage points like temple steps — the ropes and pole can be dangerous if you're too close.",
+      "Keep valuables secure in the dense crowds, which draw pickpockets.",
+      "This involves live deity worship and, in some neighborhoods, animal sacrifice — be respectful and ask before photographing rituals up close."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhairab%27s_Chariot_with_Lingo(pole)_in_Biska_Jatra.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Sunita M.", "rating": 5, "year": 2025, "comment": "The chariot tug-of-war is chaotic and thrilling — you can feel the whole city's energy pouring into pulling that rope." },
+      { "author": "Peter G.", "rating": 4, "year": 2024, "comment": "Watched the lingo pole toppling from a rooftop cafe overlooking Taumadhi Square — best decision, plenty of space and a clear view." },
+      { "author": "Anjali R.", "rating": 5, "year": 2024, "comment": "Bhaktapur's old squares make the perfect backdrop — feels like stepping into a living medieval festival." },
+      { "author": "Sam W.", "rating": 4, "year": 2023, "comment": "Crowds get tight near the chariot itself — hold onto your bag and stay near the edges if you're not comfortable being jostled." }
+    ]
+  },
+  {
+    "id": "paro-tsechu",
+    "name": "Paro Tsechu",
+    "shortName": "Paro Tsechu",
+    "city": "Paro",
+    "country": "Bhutan",
+    "continent": "Asia",
+    "category": "Masked Dance Festival",
+    "categoryIcon": "🎭",
+    "gradient": "from-amber-600 via-red-700 to-purple-800",
+    "dateLabel": "Approx. Mar 18 – Mar 23, 2027 (Bhutanese lunar calendar, exact dates confirmed closer to the date)",
+    "months": [3],
+    "durationDays": 5,
+    "crowdLevel": "High",
+    "costLevel": "$$$$",
+    "bestFor": ["Sacred tradition", "Masked dance", "Photography", "Bhutanese culture"],
+    "description": "Monks and laymen perform elaborate cham masked dances in the courtyard of Paro Dzong, reenacting stories of Guru Rinpoche and Buddhist morality tales, with comic relief from mischievous Atsara clown characters weaving through the crowd. The festival closes at dawn on the final day with the brief unveiling of a massive appliquéd thangka (thongdrel) depicting Guru Rinpoche, said to cleanse the sins of anyone who sees it.",
+    "significance": "Established in the 17th century to honor Guru Padmasambhava, the 8th-century master credited with bringing Buddhism to Bhutan, tsechus are held in every district on the 10th day of a lunar month. Paro's is among the largest and most attended, drawing Bhutanese families in their finest traditional gho and kira alongside international visitors, all part of a still-living, government-supported religious tradition rather than a staged show.",
+    "highlights": [
+      "Dawn unveiling of the giant Guru Rinpoche thongdrel, displayed for just a few hours",
+      "Cham masked dances performed by monks in the Paro Dzong courtyard",
+      "Bhutanese crowds in full traditional dress creating a vivid, authentic atmosphere"
+    ],
+    "tips": [
+      "Arrive well before dawn for the thongdrel unveiling — it's shown only briefly and draws the festival's largest crowd.",
+      "Dress modestly and follow your guide's instructions on where tourists may stand versus locals-only areas, since this is a sacred event.",
+      "Bhutan requires travel through a licensed tour operator plus a Sustainable Development Fee — book at least 6–9 months ahead as dates and accommodation fill quickly."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Atsara_(clown),_Paro_Tsechu.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Tashi D.", "rating": 5, "year": 2025, "comment": "Seeing the thongdrel unveiled at dawn, with the whole crowd hushed and reverent, was one of the most powerful moments of our trip." },
+      { "author": "Rachel N.", "rating": 5, "year": 2024, "comment": "The masked dances are mesmerizing — ask your guide to explain the stories beforehand, it adds so much meaning." },
+      { "author": "Karma T.", "rating": 4, "year": 2024, "comment": "Bhutan isn't cheap because of the mandatory fees, but the festival itself felt completely worth the cost and effort to get there." },
+      { "author": "Oliver B.", "rating": 4, "year": 2023, "comment": "Book your tour operator early — good guides and hotel rooms near Paro get snapped up well before the festival dates." }
+    ]
+  },
+  {
+    "id": "losar-tibet",
+    "name": "Losar (Tibetan New Year)",
+    "shortName": "Losar",
+    "city": "Lhasa",
+    "country": "China (Tibet)",
+    "continent": "Asia",
+    "category": "New Year Festival",
+    "categoryIcon": "🏔️",
+    "gradient": "from-blue-700 via-indigo-700 to-purple-800",
+    "dateLabel": "Feb 7, 2027 (start of the Year of the Fire Sheep; core celebrations run 3 days)",
+    "months": [2, 3],
+    "durationDays": 3,
+    "crowdLevel": "High",
+    "costLevel": "$$$",
+    "bestFor": ["Sacred tradition", "Monastery rituals", "Family celebration", "Cultural immersion"],
+    "description": "Lhasa fills with pilgrims circling the Jokhang Temple and Barkhor street on the kora, while monasteries hold cham masked dances and elaborate butter-sculpture (torma) displays. Families gather at home for special foods like guthuk noodle soup and khapse pastries, and the related Monlam Prayer Festival draws thousands of monks to the city's great monasteries over the following weeks.",
+    "significance": "Losar predates Buddhism, rooted in ancient Bon-era winter rituals to appease spirits, later folded into Tibetan Buddhist practice as the most important holiday in Tibetan culture. It marks renewal and the driving out of the old year's misfortune while honoring both religious teachers and family ancestors, observed with equal weight in monasteries and private homes.",
+    "highlights": [
+      "Dawn rituals and mass monk gatherings around the Jokhang Temple and Barkhor circuit",
+      "Cham masked dances and butter-sculpture displays at Lhasa's monasteries",
+      "Family celebrations with traditional foods and home shrine offerings"
+    ],
+    "tips": [
+      "Confirm current-year Tibet access rules well ahead of travel — the region has at times restricted foreign entry during Losar and the following Monlam period.",
+      "Foreigners cannot travel independently in Tibet — a Tibet Travel Permit and licensed local guide are mandatory, arranged weeks in advance.",
+      "Be especially respectful at monasteries: dress modestly, avoid photography in restricted areas, and walk clockwise around religious sites and stupas."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Getting_ready_for_Losar.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Tenzin O.", "rating": 5, "year": 2025, "comment": "Watching families make khapse pastries together and visiting the Jokhang at dawn gave us a real sense of what Losar means beyond the public rituals." },
+      { "author": "Julia F.", "rating": 4, "year": 2024, "comment": "Getting the permit took longer than expected — start the process with your tour operator at least a month out." },
+      { "author": "Pema K.", "rating": 5, "year": 2024, "comment": "The Barkhor circuit during Losar is unforgettable — thousands of pilgrims, prayer flags, and incense smoke everywhere." },
+      { "author": "Daniel C.", "rating": 4, "year": 2023, "comment": "Double-check Tibet's entry rules for the specific dates you want — access has been unpredictable around this time of year in the past." }
+    ]
+  },
+  {
+    "id": "golden-eagle-festival",
+    "name": "Golden Eagle Festival",
+    "shortName": "Eagle Festival",
+    "city": "Bayan-Ölgii",
+    "country": "Mongolia",
+    "continent": "Asia",
+    "category": "Nomadic Heritage Festival",
+    "categoryIcon": "🦅",
+    "gradient": "from-amber-700 via-orange-800 to-slate-700",
+    "dateLabel": "Oct 3 – Oct 4, 2026",
+    "months": [10],
+    "durationDays": 2,
+    "crowdLevel": "Low",
+    "costLevel": "$$$",
+    "bestFor": ["Nomadic culture", "Horseback tradition", "Photography", "Off-the-beaten-path"],
+    "description": "Kazakh eagle hunters (burkitshi) in traditional fox-fur hats and embroidered robes compete on horseback in the Altai Mountains, releasing their golden eagles from cliffs and hilltops to test speed, agility, and precision at hunting lures. The event also features horseback games, archery, and a judged contest for the best-dressed hunter and eagle.",
+    "significance": "The modern festival was established in 2000 to help preserve the Kazakh tradition of eagle-hunting, a practice with roots going back roughly a thousand years in the region, and UNESCO recognized Kazakh eagle falconry as Intangible Cultural Heritage in 2010. It remains a genuine living tradition among western Mongolia's ethnic Kazakh community rather than a tourist reenactment, with over 300 practicing eagle hunters today.",
+    "highlights": [
+      "Eagle hunters releasing birds from cliffs to swoop down at lures, judged for speed and precision",
+      "Parade and judging of hunters' traditional dress, saddlery, and eagles",
+      "Traditional Kazakh horseback games and archery demonstrations"
+    ],
+    "tips": [
+      "Ölgii is remote — flights from Ulaanbaatar are limited and weather-dependent, so book travel and lodging well in advance.",
+      "October in the Altai Mountains is cold, often below freezing at night — pack serious cold-weather layers.",
+      "Ask permission before photographing hunters and their eagles up close; this is a competition and cultural tradition for Kazakh families, not a photo prop."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Eagle_Festival_Mongolia_5.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Batyr N.", "rating": 5, "year": 2025, "comment": "Watching an eagle swoop down a mountainside straight to its hunter's arm was one of the most incredible things I've witnessed while traveling." },
+      { "author": "Ingrid S.", "rating": 5, "year": 2024, "comment": "Small and remote compared to other festivals we've been to, which made it feel so much more genuine and personal." },
+      { "author": "Marc D.", "rating": 4, "year": 2024, "comment": "Getting to Ölgii took real planning — flights are infrequent, so build in flexibility around weather delays." },
+      { "author": "Aigerim B.", "rating": 4, "year": 2023, "comment": "Bring proper cold weather gear — we underestimated how cold the Altai Mountains get in October." }
+    ]
+  },
+  {
+    "id": "thingyan",
+    "name": "Thingyan Water Festival",
+    "shortName": "Thingyan",
+    "city": "Mandalay & Yangon",
+    "country": "Myanmar",
+    "continent": "Asia",
+    "category": "New Year Water Festival",
+    "categoryIcon": "💦",
+    "gradient": "from-sky-500 via-cyan-500 to-blue-600",
+    "dateLabel": "Apr 13 – Apr 16, 2027",
+    "months": [4],
+    "durationDays": 4,
+    "crowdLevel": "Extreme",
+    "costLevel": "$",
+    "bestFor": ["Water fights", "New Year celebration", "Street parties", "Group travel"],
+    "description": "Myanmar's New Year erupts into a nationwide water fight: streets fill with makeshift stages, hoses, water guns, and buckets as people of all ages soak each other in a joyful, all-day free-for-all, especially along Yangon's and Mandalay's main avenues. Alongside the water play, many families visit monasteries, wash Buddha images, and perform acts of merit-making to start the year well.",
+    "significance": "Thingyan marks the Burmese solar new year and is rooted in a Hindu-Buddhist legend involving the deva Thagyamin descending to earth, with the water-throwing symbolizing the washing away of the past year's misfortune and sin. Despite its uninhibited party atmosphere today, the festival retains a devotional core — many participants also observe monastic almsgiving and merit-making rituals during the same days.",
+    "highlights": [
+      "City-wide water fights — pop-up stages and hoses along main streets in Yangon and Mandalay",
+      "Monastery visits and Buddha image washing as part of New Year merit-making",
+      "Live music stages and DJ sets running alongside the daytime water battles"
+    ],
+    "tips": [
+      "Expect to get completely soaked in public regardless of whether you participate — protect phones and electronics in waterproof bags.",
+      "Wear clothes you don't mind getting drenched and avoid anything valuable or delicate while out on festival streets.",
+      "Political and social conditions in Myanmar can affect travel safety and festival scale — check current travel advisories before planning a trip."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thingyan_water_festival_in_Yangon.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Thura A.", "rating": 5, "year": 2025, "comment": "Total chaos in the best way — everyone in the street, from kids to grandparents, joining in the water fights together." },
+      { "author": "Louise M.", "rating": 4, "year": 2024, "comment": "Loved it, but bring a dry bag for your phone — there is genuinely no staying dry once you're near a main street stage." },
+      { "author": "Zaw H.", "rating": 5, "year": 2024, "comment": "Visiting the monastery in the morning before joining the water fights in the afternoon gave a nice balance of reflection and fun." },
+      { "author": "Priya V.", "rating": 4, "year": 2023, "comment": "Check the current situation in the country before booking — access and safety conditions can change and affect how festivities look." }
+    ]
+  },
+  {
+    "id": "bon-om-touk",
+    "name": "Bon Om Touk (Cambodian Water Festival)",
+    "shortName": "Bon Om Touk",
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "continent": "Asia",
+    "category": "Water Festival",
+    "categoryIcon": "🚣",
+    "gradient": "from-blue-600 via-teal-600 to-cyan-700",
+    "dateLabel": "Nov 23 – Nov 25, 2026 (lunar full moon of the Kadeuk month)",
+    "months": [11],
+    "durationDays": 3,
+    "crowdLevel": "Extreme",
+    "costLevel": "$",
+    "bestFor": ["Boat races", "Fireworks", "River spectacle", "Group travel"],
+    "description": "Hundreds of thousands gather along the Tonle Sap and Mekong riverbanks in Phnom Penh to watch dozens of long, brightly painted dragon boats race, crewed by dozens of paddlers each, while illuminated barges and fireworks light up the river after dark. The festival marks the unique natural reversal of the Tonle Sap River's flow, celebrated with music, food stalls, and an enormous riverside crowd.",
+    "significance": "Bon Om Touk celebrates the seasonal reversal of the Tonle Sap's current — a phenomenon central to Cambodia's fishing and rice-farming cycle — as well as the historic naval strength of the Khmer Empire, with the boat races echoing ancient naval traditions. Note that crowd safety is a serious concern here: a bridge stampede during the 2010 festival killed over 350 people, prompting ongoing crowd-management changes in later years.",
+    "highlights": [
+      "Dragon boat races on the Tonle Sap and Mekong rivers, crewed by dozens of paddlers per boat",
+      "Illuminated float parade and fireworks over the river after dark",
+      "Riverside food stalls, music, and an enormous three-day street party atmosphere"
+    ],
+    "tips": [
+      "Crowd density has led to serious safety incidents in the past — stay alert to crowd flow, avoid bottlenecked bridges, and keep close to your group.",
+      "Book Phnom Penh accommodation early; hotels near the riverfront fill up fast and prices rise for the festival period.",
+      "Watch races from a riverside restaurant terrace or rooftop if you prefer to avoid the densest street-level crowds."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodia_Water_Festival_1914.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Sophea K.", "rating": 5, "year": 2025, "comment": "The boat races are thrilling to watch from the riverbank — the whole city turns out and the energy is infectious." },
+      { "author": "Nathan G.", "rating": 4, "year": 2024, "comment": "We watched from a rooftop bar overlooking the river, which felt like a smart way to enjoy the fireworks without the crush of the crowd." },
+      { "author": "Dara P.", "rating": 4, "year": 2024, "comment": "Be mindful of crowd crush risk, especially on bridges and narrow riverside paths — stay aware of your surroundings." },
+      { "author": "Elise T.", "rating": 5, "year": 2023, "comment": "Loved the illuminated boat parade at night — such a beautiful, unexpected sight on the river after the daytime races." }
+    ]
+  },
+  {
+    "id": "boun-that-luang",
+    "name": "Boun That Luang",
+    "shortName": "That Luang Festival",
+    "city": "Vientiane",
+    "country": "Laos",
+    "continent": "Asia",
+    "category": "Buddhist Festival",
+    "categoryIcon": "🕉️",
+    "gradient": "from-amber-500 via-yellow-600 to-orange-600",
+    "dateLabel": "Around Nov 24, 2026 (full moon of the 12th lunar month)",
+    "months": [11],
+    "durationDays": 3,
+    "crowdLevel": "High",
+    "costLevel": "$",
+    "bestFor": ["Sacred procession", "Candlelit ritual", "Alms-giving", "Cultural immersion"],
+    "description": "Laos's largest religious gathering centers on the golden Pha That Luang stupa in Vientiane, where a candlelit \"wax castle\" procession circles the temple the night before the full moon, followed by a dawn mass alms-giving to monks from across the country. On the final full-moon night, thousands of pilgrims circle the illuminated stupa three times carrying candles, incense, and flowers, while a lively trade fair fills the surrounding grounds.",
+    "significance": "Pha That Luang is Laos's most important religious monument and national symbol, believed to enshrine a Buddha relic and rebuilt in its current gilded form in 1566 by King Setthathirath after the Lan Xang capital moved to Vientiane. Boun That Luang is considered the pinnacle of the Lao Buddhist festival calendar, drawing pilgrims from across the country for what is fundamentally a devotional act rather than a public spectacle.",
+    "highlights": [
+      "Candlelit procession circling the golden stupa on the full-moon night",
+      "Dawn mass alms-giving (tak bat) to hundreds of monks",
+      "\"Wax castle\" candlelight procession starting the evening before at Wat Simeuang"
+    ],
+    "tips": [
+      "This is Laos's most sacred Buddhist event — dress modestly with shoulders and knees covered, and avoid touching monks, especially for women.",
+      "Arrive very early for the dawn alms-giving to get a good vantage point without disrupting the ceremony, and skip flash photography near worshippers.",
+      "Book Vientiane accommodation well ahead — hotels fill up fast during festival week and traffic around the stupa gets heavy."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pha_That_Luang.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Somchai V.", "rating": 5, "year": 2025, "comment": "Seeing thousands of pilgrims circle the stupa by candlelight on the final night was one of the most serene, moving things I've witnessed." },
+      { "author": "Claire O.", "rating": 4, "year": 2024, "comment": "The dawn alms-giving was beautiful but very early — worth setting an alarm for, we almost missed the best part." },
+      { "author": "Bounmy S.", "rating": 5, "year": 2024, "comment": "The trade fair around the stupa has great food and a real local, festive feel alongside the religious ceremonies." },
+      { "author": "Henry L.", "rating": 4, "year": 2023, "comment": "Traffic gets heavy near the stupa during the festival — allow extra time to get there and back from your hotel." }
+    ]
+  }
 ];
 
 export function getEventById(id) {
