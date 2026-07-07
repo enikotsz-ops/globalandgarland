@@ -5,10 +5,9 @@
 
 export const CONFIG = {
   // Supabase project -> Project Settings -> API -> "Project URL".
-  // e.g. "https://abcdefghijk.supabase.co"
-  SUPABASE_URL: "",
+  SUPABASE_URL: "https://lufvtpudctecjadbwmqo.supabase.co",
 
   // Supabase project -> Project Settings -> API -> "anon public" key.
   // Safe to expose client-side; Row Level Security policies control access.
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_ANON_KEY: "sb_publishable_z0JYUI1TE3VyHeFll2hkWQ_mgfxEbQw",
 };
