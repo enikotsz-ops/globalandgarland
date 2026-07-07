@@ -5,7 +5,7 @@ export function renderSuggest(root) {
   root.innerHTML = `
     <section class="max-w-2xl mx-auto fade-in">
       <h1 class="font-serif text-3xl sm:text-4xl">Suggest a festival</h1>
-      <p class="text-neutral-400 mt-2">Know a cultural celebration the world should see — especially one that isn't on every travel list? Tell us about it. Every suggestion is read by a human, and the best ones get fully researched and added to the catalog.</p>
+      <p class="text-neutral-400 mt-2">Know a cultural celebration the world should see - especially one that isn't on every travel list? Tell us about it. Every suggestion is read by a human, and the best ones get fully researched and added to the catalog.</p>
 
       <div id="suggest-form-wrap" class="mt-8 rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6"></div>
     </section>
@@ -14,7 +14,7 @@ export function renderSuggest(root) {
   const wrap = root.querySelector("#suggest-form-wrap");
 
   if (!isReviewsConfigured()) {
-    wrap.innerHTML = `<p class="text-sm text-neutral-400 text-center py-2">📮 Suggestions are coming soon — check back shortly.</p>`;
+    wrap.innerHTML = `<p class="text-sm text-neutral-400 text-center py-2">📮 Suggestions are coming soon - check back shortly.</p>`;
     return;
   }
 

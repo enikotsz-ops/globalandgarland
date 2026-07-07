@@ -80,11 +80,11 @@ export function renderCompare(root) {
           const price = cheapestFlightPrice(origin, e.nearestAirport, e.dateLabel);
           return price != null
             ? `<span class="text-sm font-semibold">${formatUSD(price)}</span> <span class="text-[11px] text-neutral-500">round trip, est.</span>`
-            : `<span class="text-xs text-neutral-500">—</span>`;
+            : `<span class="text-xs text-neutral-500">-</span>`;
         } },
       { label: "Top review", cell: (e) => {
           const top = [...e.reviews].sort((a, b) => b.rating - a.rating)[0];
-          return top ? `<p class="text-xs text-neutral-400 italic leading-snug">"${escapeHtml(top.comment)}"</p><p class="text-[11px] text-neutral-600 mt-1">— ${escapeHtml(top.author)}</p>` : "";
+          return top ? `<p class="text-xs text-neutral-400 italic leading-snug">"${escapeHtml(top.comment)}"</p><p class="text-[11px] text-neutral-600 mt-1">- ${escapeHtml(top.author)}</p>` : "";
         } },
     ];
 

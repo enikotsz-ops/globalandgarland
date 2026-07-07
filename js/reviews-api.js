@@ -39,7 +39,7 @@ export async function fetchReviews(eventId) {
 export async function submitReview(eventId, { author, rating, comment, visitedYear }) {
   const client = await getClient();
   if (!client) {
-    return { ok: false, error: "Reviews aren't set up yet — check back soon." };
+    return { ok: false, error: "Reviews aren't set up yet - check back soon." };
   }
   const { error } = await client.from("reviews").insert({
     event_id: eventId,
@@ -57,7 +57,7 @@ export async function submitReview(eventId, { author, rating, comment, visitedYe
 export async function submitSuggestion({ festivalName, location, dateInfo, description, submitterName }) {
   const client = await getClient();
   if (!client) {
-    return { ok: false, error: "Suggestions aren't set up yet — check back soon." };
+    return { ok: false, error: "Suggestions aren't set up yet - check back soon." };
   }
   const { error } = await client.from("suggestions").insert({
     festival_name: festivalName,

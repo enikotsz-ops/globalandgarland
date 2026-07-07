@@ -100,7 +100,7 @@ export function renderDetail(root, id) {
     <section id="flights-widget" class="mt-12 scroll-mt-20">
       <div class="rounded-2xl border border-dashed border-white/15 bg-white/[0.02] p-6 text-center">
         <div class="text-3xl mb-2">✈️</div>
-        <h2 class="font-serif text-xl mb-1">Flight search — coming soon</h2>
+        <h2 class="font-serif text-xl mb-1">Flight search - coming soon</h2>
         <p class="text-sm text-neutral-500 max-w-md mx-auto">We're working on live flight prices to ${escapeHtml(event.city)}. Check back soon, or search your usual flight site in the meantime.</p>
       </div>
     </section>
@@ -147,7 +147,7 @@ function renderReviewForm(root, event) {
 
   if (!isReviewsConfigured()) {
     wrap.innerHTML = `
-      <p class="text-sm text-neutral-400 text-center py-1">💬 Posting your own review is coming soon — for now, enjoy reviews from our community below.</p>`;
+      <p class="text-sm text-neutral-400 text-center py-1">💬 Posting your own review is coming soon - for now, enjoy reviews from our community below.</p>`;
     return;
   }
 

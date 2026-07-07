@@ -1,5 +1,5 @@
 // Fill these in to activate real visitor reviews.
-// Nothing breaks if they're left blank — the app just shows a
+// Nothing breaks if they're left blank - the app just shows a
 // graceful "not set up yet" state for that feature.
 // (Donations use the Ko-fi widget embedded directly in index.html.)
 
