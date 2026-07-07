@@ -3492,6 +3492,259 @@ export const EVENTS = [
       { "author": "Sofía B.", "rating": 4, "year": 2023, "comment": "Small-town scale, huge spiritual weight. Bring cash, water, and patience; services in Yare are basic on the feast day." },
       { "author": "Liam H.", "rating": 4, "year": 2023, "comment": "Logistics from Caracas take planning in the current situation, but the cofradía members were incredibly welcoming and proud to explain the tradition." }
     ]
+  },
+
+  {
+    "id": "venice-biennale",
+    "name": "Venice Biennale (La Biennale di Venezia)",
+    "shortName": "Venice Biennale",
+    "city": "Venice",
+    "country": "Italy",
+    "continent": "Europe",
+    "category": "Art Exhibition",
+    "categoryIcon": "🎨",
+    "gradient": "from-teal-500 via-sky-600 to-indigo-800",
+    "dateLabel": "61st Art Biennale: through Nov 22, 2026 (art editions in even years, architecture in odd)",
+    "months": [5, 6, 7, 8, 9, 10, 11],
+    "durationDays": 197,
+    "crowdLevel": "High",
+    "costLevel": "$$$",
+    "bestFor": ["Contemporary art", "Architecture", "City break", "Culture season"],
+    "description": "For six months, Venice becomes the world's most important stage for contemporary art: national pavilions across the Giardini and the vast rope-works halls of the Arsenale present each country's chosen artists, while dozens of collateral exhibitions take over palazzos, churches, and warehouses across the whole city. Alternate years switch the spotlight to the Architecture Biennale in the same venues.",
+    "significance": "Founded in 1895, the Biennale is the oldest and most prestigious recurring exhibition on earth - the 'Olympics of the art world' - and its Golden Lion awards can define artists' careers. The national-pavilion format makes it a rare place where countries speak to each other through art, and its offshoots now span architecture, cinema (the Venice Film Festival), dance, music, and theatre.",
+    "highlights": [
+      "The Giardini's historic national pavilions, each an architectural statement in itself",
+      "The Arsenale - a curated main exhibition inside Venice's medieval shipyards",
+      "Collateral shows in palazzos and churches you'd otherwise never enter"
+    ],
+    "tips": [
+      "Two full days minimum: one for the Giardini, one for the Arsenale - comfortable shoes are non-negotiable.",
+      "Visit in the shoulder months (May-June or September-October) to dodge both summer heat and peak crowds.",
+      "Buy the multi-entry ticket if you can - one pass, both main venues, and re-entry on separate days."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giardini_biennale_Brazilian_pavilion_2011.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Chiara B.", "rating": 5, "year": 2026, "comment": "The Arsenale alone took us six hours and we didn't want it to end. The setting is half the artwork." },
+      { "author": "Daniel R.", "rating": 5, "year": 2024, "comment": "Went in late October - thin crowds, golden light on the lagoon, and we walked straight into every pavilion." },
+      { "author": "Sofia M.", "rating": 4, "year": 2024, "comment": "Don't skip the collateral events - a show in a crumbling palazzo on the Grand Canal beat half the official pavilions." },
+      { "author": "Owen T.", "rating": 4, "year": 2022, "comment": "Two days was barely enough. Book the multi-day ticket and split Giardini and Arsenale across separate mornings." }
+    ]
+  },
+  {
+    "id": "edinburgh-fringe",
+    "name": "Edinburgh Festival Fringe",
+    "shortName": "Edinburgh Fringe",
+    "city": "Edinburgh",
+    "country": "Scotland, UK",
+    "continent": "Europe",
+    "category": "Performing Arts",
+    "categoryIcon": "🎭",
+    "gradient": "from-fuchsia-600 via-purple-700 to-indigo-800",
+    "dateLabel": "Aug 7 - 31, 2026",
+    "months": [8],
+    "durationDays": 25,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$$",
+    "bestFor": ["Comedy & theatre", "Street performance", "Nightlife", "Discovery"],
+    "description": "The world's largest arts festival swallows Edinburgh whole every August: over 3,000 shows a day across hundreds of venues - from grand theatres to pub basements, shipping containers, and moving buses - spanning comedy, theatre, cabaret, circus, and everything unclassifiable, while the Royal Mile becomes a nonstop gauntlet of street performers and flyer-wielding casts.",
+    "significance": "Born in 1947 when eight uninvited theatre companies turned up alongside the official Edinburgh International Festival and performed anyway, the Fringe enshrined its founding principle in its name: no curation, no selection - anyone with a show and a venue can perform. That open-access model made it the launchpad for generations of comedy and theatre careers, from future Pythons to countless stand-up stars.",
+    "highlights": [
+      "The Royal Mile in full flow - street performers, pipers, and casts pitching their shows",
+      "Landing on a brilliant unknown show in a 40-seat basement before anyone's heard of it",
+      "Late-night comedy and cabaret running well past midnight across the city"
+    ],
+    "tips": [
+      "Book accommodation absurdly early (by spring) or commute in from Glasgow - August prices in Edinburgh are the UK's most notorious.",
+      "Mix two or three booked 'sure things' a day with impulse picks from flyers and half-price ticket boards - discovery is the point.",
+      "Pack for four seasons in one day: an Edinburgh August serves sun, wind, and sideways rain before lunch."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh_fringe_royal_mile_street_performance.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Hamish D.", "rating": 5, "year": 2025, "comment": "Saw eleven shows in three days, four were brilliant, one was life-changing, two were gloriously terrible. That ratio IS the Fringe." },
+      { "author": "Laura K.", "rating": 4, "year": 2024, "comment": "Stayed in Glasgow and trained in daily - saved a fortune and the last train home was full of comedians doing bits." },
+      { "author": "Tom W.", "rating": 5, "year": 2024, "comment": "The free-fringe shows in pub back rooms were some of our favourites. Bring cash for the bucket at the end." },
+      { "author": "Anja P.", "rating": 4, "year": 2023, "comment": "Overwhelming in the best way, but plan rest days - three shows a day for a week broke me by Thursday." }
+    ]
+  },
+  {
+    "id": "mongol-derby",
+    "name": "Mongol Derby",
+    "shortName": "Mongol Derby",
+    "city": "The steppe (route changes yearly)",
+    "country": "Mongolia",
+    "continent": "Asia",
+    "category": "Endurance Race",
+    "categoryIcon": "🐎",
+    "gradient": "from-emerald-600 via-lime-600 to-amber-600",
+    "dateLabel": "Early-mid August 2026 (~10-day race)",
+    "months": [8],
+    "durationDays": 10,
+    "crowdLevel": "Low",
+    "costLevel": "$$$$",
+    "bestFor": ["Extreme adventure", "Horseback riding", "Nomadic culture", "Bucket list"],
+    "description": "Widely called the world's longest and toughest horse race: riders cover roughly 1,000 kilometres of open Mongolian steppe over about ten days, changing between semi-wild local horses every 40 kilometres at herder-run stations, navigating alone by GPS, and sleeping in gers with nomadic families or under the stars. Around 40 riders start each year; injuries and retirements are routine, and simply finishing is the achievement.",
+    "significance": "The race recreates Genghis Khan's 13th-century Örtöö - the horse messenger relay system that carried news across the largest land empire in history at unheard-of speed. Run since 2009 with the blessing and participation of hundreds of herder families who supply and care for the horses, it doubles as a working showcase of Mongolia's living horse culture, where children learn to ride before they can walk.",
+    "highlights": [
+      "Riding half-wild Mongolian horses across terrain unchanged since the Khan's messengers crossed it",
+      "Overnighting with nomadic herder families at the horse stations",
+      "The finish line - fewer than half of some years' fields reach it"
+    ],
+    "tips": [
+      "This is a competitor's event, not a spectator one - entry runs around £14,500, applications open a year-plus ahead, and organisers vet riding experience seriously.",
+      "Train hard before you come: expect 10-13 hours a day in the saddle, and most retirements are from injury and exhaustion in the first days.",
+      "Not ready to race? Mongolia's Naadam festival each July offers the country's horse racing, wrestling, and archery as a spectacular - and spectatable - alternative."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naadam_2023_-_Horse_racing_11.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Kate F.", "rating": 5, "year": 2025, "comment": "The hardest and best thing I've ever done. Day three I wanted to quit; day ten I cried at the finish. The herder families made the whole race." },
+      { "author": "Josh M.", "rating": 5, "year": 2024, "comment": "You are handed a semi-wild horse 25+ times and expected to cope. If that sentence excites rather than terrifies you, apply." },
+      { "author": "Elin S.", "rating": 4, "year": 2024, "comment": "Broke two ribs on day five and finished anyway - the medics are excellent and the steppe is worth every bruise." },
+      { "author": "Marco V.", "rating": 4, "year": 2023, "comment": "Went as support crew for a rider. Even from the stations, watching the steppe swallow the field each morning was extraordinary." }
+    ]
+  },
+  {
+    "id": "palio-di-siena",
+    "name": "Palio di Siena",
+    "shortName": "Palio di Siena",
+    "city": "Siena",
+    "country": "Italy",
+    "continent": "Europe",
+    "category": "Historic Horse Race",
+    "categoryIcon": "🏇",
+    "gradient": "from-amber-600 via-orange-700 to-red-800",
+    "dateLabel": "Jul 2 & Aug 16 every year - next: Aug 16, 2026",
+    "months": [7, 8],
+    "durationDays": 4,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$",
+    "bestFor": ["History & tradition", "Spectacle", "Italian culture", "Photography"],
+    "description": "Ten of Siena's seventeen contrade (medieval neighbourhoods) race bareback horses three laps around the shell-shaped Piazza del Campo in a race lasting barely 90 seconds - preceded by four days of trials, contrada dinners in the streets, blessings of horses inside churches, and a two-hour Renaissance costume procession. The piazza packs with tens of thousands standing free in the centre while the city vibrates with centuries-old rivalries.",
+    "significance": "Run in essentially its current form since 1633, the Palio is not a re-enactment but the living heart of Sienese identity: every citizen belongs to a contrada from birth, with its own church, museum, baptismal font, and sworn rivals. Victory brings a year of glory and the painted silk banner (the palio itself); the intensity of neighbourhood loyalty around it has few parallels anywhere in Europe.",
+    "highlights": [
+      "The 90-second race itself - bareback riders hurtling around a piazza lined with mattresses at the deadliest corner",
+      "The Corteo Storico - a two-hour procession of 600+ participants in Renaissance dress",
+      "Contrada life around race days: street dinners, drumming, flag-throwing, and the blessing of each horse in its contrada church"
+    ],
+    "tips": [
+      "Standing in the piazza centre is free but you must enter hours early, and exits close before the race - bring water, a hat, and patience for the heat.",
+      "Balcony and grandstand seats with a guaranteed view sell through agencies months ahead at steep prices - book by early spring.",
+      "Come two or three days early for the trial races (prove) and contrada dinners - many visitors find them more atmospheric than race day itself."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_Palio_di_Siena_luglio_2008_1.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Giulia T.", "rating": 5, "year": 2025, "comment": "Ninety seconds of race, four days of atmosphere, a lifetime of memory. Eat at a contrada dinner if you possibly can - strangers welcomed us like family." },
+      { "author": "Ben H.", "rating": 4, "year": 2024, "comment": "Stood in the campo centre: unforgettable but brutal. Five hours in July sun with no exit - bring twice the water you think." },
+      { "author": "Martina L.", "rating": 5, "year": 2024, "comment": "Watching a horse blessed inside a church, to total silence, then the whole contrada erupting outside - nothing prepared me for that." },
+      { "author": "Steve P.", "rating": 4, "year": 2023, "comment": "We paid for a balcony spot and it was worth every euro for my parents. The piazza crush is a young person's game." }
+    ]
+  },
+  {
+    "id": "venice-film-festival",
+    "name": "Venice International Film Festival",
+    "shortName": "Venice Film Festival",
+    "city": "Venice Lido",
+    "country": "Italy",
+    "continent": "Europe",
+    "category": "Film Festival",
+    "categoryIcon": "🎬",
+    "gradient": "from-red-600 via-rose-700 to-slate-900",
+    "dateLabel": "Late Aug - early Sep 2026 (83rd edition; exact dates set by La Biennale)",
+    "months": [8, 9],
+    "durationDays": 11,
+    "crowdLevel": "High",
+    "costLevel": "$$$$",
+    "bestFor": ["Cinema", "Star-spotting", "Glamour", "City break"],
+    "description": "The world's oldest film festival turns the Lido - Venice's beach island - into cinema's most glamorous fortnight: world premieres compete for the Golden Lion in the historic Palazzo del Cinema, stars arrive by water taxi to the red carpet, and unlike some industry-only festivals, the public can buy tickets to screenings, including premieres, and line the barriers within metres of the carpet.",
+    "significance": "Founded in 1932 as part of the Venice Biennale, it is the original film festival - the model every other one followed - and its Golden Lion is among cinema's most coveted prizes. In recent decades it has become the traditional launchpad of the awards season, with a long run of premieres that went on to win Oscars, all set against the only red carpet in the world that guests reach by boat.",
+    "highlights": [
+      "Stars arriving by water taxi to the red carpet - a uniquely Venetian spectacle",
+      "Public tickets to world premieres in the Sala Grande",
+      "The Lido's beach-town festival atmosphere, a vaporetto ride from Venice proper"
+    ],
+    "tips": [
+      "Public tickets go on sale online in the weeks before the festival - premieres sell out in minutes, but daytime repeat screenings are very gettable.",
+      "Stay in Venice proper or on the Lido's quieter end; the vaporetto to the festival runs late and beats Lido hotel premiums.",
+      "No ticket needed for the red carpet barriers - claim a spot by late afternoon for the big evening premieres."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Venice_2020_Red_Carpet.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Alessandra V.", "rating": 5, "year": 2025, "comment": "Bought a public ticket to a world premiere and sat two rows behind the director. No other festival lets you do that." },
+      { "author": "James C.", "rating": 4, "year": 2024, "comment": "The water-taxi arrivals are the best free show in cinema. We watched from the barriers with spritzes from the kiosk." },
+      { "author": "Noemi F.", "rating": 5, "year": 2024, "comment": "September on the Lido: morning swim, afternoon premiere, evening in Venice. The most civilised festival on earth." },
+      { "author": "Priya D.", "rating": 4, "year": 2023, "comment": "Set ticket alarms - the Sala Grande premieres vanished in minutes. Daytime screenings were easy though, and often had the cast present." }
+    ]
+  },
+  {
+    "id": "frieze-london",
+    "name": "Frieze London",
+    "shortName": "Frieze London",
+    "city": "London",
+    "country": "UK",
+    "continent": "Europe",
+    "category": "Art Fair",
+    "categoryIcon": "🖼️",
+    "gradient": "from-slate-600 via-violet-700 to-fuchsia-700",
+    "dateLabel": "Mid-October 2026 (Regent's Park; run together with Frieze Masters)",
+    "months": [10],
+    "durationDays": 5,
+    "crowdLevel": "High",
+    "costLevel": "$$$",
+    "bestFor": ["Contemporary art", "People-watching", "Gallery hopping", "City break"],
+    "description": "For one October week, two vast bespoke tents in Regent's Park hold the centre of the global art world: Frieze London gathers the leading contemporary galleries from dozens of countries, while its sibling fair Frieze Masters, a walk away across the park, spans everything from antiquities to 20th-century masters. Around them, all of London joins in - major auctions, museum openings, and gallery parties make it the city's defining art week.",
+    "significance": "Launched in 2003 by the founders of frieze magazine, the fair rewired London's art calendar and helped cement the city as Europe's contemporary-art capital, spawning sister fairs in New York, Los Angeles, and Seoul. Frieze Sculpture, its free outdoor exhibition of large-scale works in Regent's Park's English Gardens, opens weeks earlier and remains one of London's best free art experiences.",
+    "highlights": [
+      "The main fair - hundreds of the world's top galleries under one roof",
+      "Frieze Masters - six millennia of art in a single tent across the park",
+      "Frieze Sculpture - free monumental works dotted through Regent's Park"
+    ],
+    "tips": [
+      "Buy timed tickets well ahead and go on a weekday morning - Saturday afternoons are shoulder-to-shoulder.",
+      "The combined Frieze London + Masters ticket is the better deal, connected by a pleasant walk through the park.",
+      "No ticket budget? Frieze Sculpture in the English Gardens is completely free, and London's museums time their biggest openings to fair week."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frieze_Art_Fair_2007_(1676072946).jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Olivia H.", "rating": 5, "year": 2025, "comment": "Frieze Masters stole the show for me - Egyptian antiquities three booths from a Picasso. Where else?" },
+      { "author": "Raj P.", "rating": 4, "year": 2024, "comment": "Went Thursday at opening and had an hour of calm before the crowds. By 2pm it was a fashionable crush." },
+      { "author": "Emma S.", "rating": 4, "year": 2024, "comment": "The free sculpture park was the surprise highlight - we picnicked among million-pound artworks." },
+      { "author": "Lucas W.", "rating": 4, "year": 2023, "comment": "The people-watching rivals the art. Budget for the week around it too - the gallery openings across Mayfair are free and superb." }
+    ]
+  },
+  {
+    "id": "art-basel-miami",
+    "name": "Art Basel Miami Beach",
+    "shortName": "Art Basel Miami",
+    "city": "Miami Beach, Florida",
+    "country": "USA",
+    "continent": "North America",
+    "category": "Art Fair",
+    "categoryIcon": "🌴",
+    "gradient": "from-cyan-500 via-fuchsia-600 to-orange-500",
+    "dateLabel": "Early December 2026 (the anchor of Miami Art Week)",
+    "months": [12],
+    "durationDays": 5,
+    "crowdLevel": "Extreme",
+    "costLevel": "$$$$",
+    "bestFor": ["Contemporary art", "Nightlife", "People-watching", "Winter sun"],
+    "description": "The Americas' biggest art fair takes over the Miami Beach Convention Center each December with nearly 300 leading galleries, while the surrounding Miami Art Week explodes across the city: a dozen satellite fairs, museum openings, the Wynwood murals district in overdrive, beachfront installations, and a nightlife calendar of brand parties and pop-ups that has become a spectacle in its own right.",
+    "significance": "Launched in 2002 as the Swiss fair Art Basel's American edition, it transformed Miami from an art-world afterthought into the hemisphere's art capital and December's unmissable market moment. Its cultural ripple effects reshaped the city itself - Wynwood's warehouse murals, the Pérez and ICA museums' rise, and the Design District all grew in its orbit.",
+    "highlights": [
+      "The main fair - nearly 300 top galleries from across the globe",
+      "Miami Art Week's satellite fairs and beachfront installations",
+      "Wynwood Walls and the city's museums at their year-round peak"
+    ],
+    "tips": [
+      "Book flights and hotels by early autumn - Art Week is Miami's priciest and most sold-out stretch of the year.",
+      "Buy fair tickets online ahead and go early on a weekday; save the satellite fairs (many cheaper or free) for afternoons.",
+      "Skip driving - traffic seizes up across the causeways all week; rideshares, the free trolleys, and walking Miami Beach work far better."
+    ],
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Art_Basel_Miami_Beach_2021_03.jpg", "credit": "Photo via Wikimedia Commons" },
+    "reviews": [
+      { "author": "Isabella R.", "rating": 5, "year": 2025, "comment": "The main fair is world-class but Art Week is the real event - we saw as much great art free in Wynwood and the satellites as inside the convention center." },
+      { "author": "Derek J.", "rating": 4, "year": 2024, "comment": "Booked our hotel in September and still paid double normal rates. December in Miami is its own economy." },
+      { "author": "Camille N.", "rating": 4, "year": 2024, "comment": "Do NOT rent a car. We walked and trolleyed everywhere while friends sat in causeway traffic for hours." },
+      { "author": "Andre M.", "rating": 5, "year": 2023, "comment": "Seventy-degree beach mornings and Basquiats by afternoon. The perfect December escape if you plan early." }
+    ]
   }
 ];
 
