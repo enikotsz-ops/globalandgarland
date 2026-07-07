@@ -5,6 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Globe & Garland — Cultural Festival Explorer</title>
 <script src="https://cdn.tailwindcss.com"></script>
+<script>
+  // Navy theme: remap the neutral palette (used throughout the app) to
+  // tints of the brand background #222f5b, with warm amber as the
+  // complementary accent (left as Tailwind default).
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          neutral: {
+            100: "#eef1f8",
+            200: "#dce2f0",
+            300: "#c2cbe2",
+            400: "#93a0c4",
+            500: "#68769d",
+            600: "#485579",
+            700: "#39466b",
+            800: "#2b3763",
+            900: "#1a2449",
+            950: "#222f5b",
+          },
+        },
+      },
+    },
+  };
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css" />
@@ -25,7 +50,7 @@
         </a>
         <a href="#/suggest" data-nav="suggest" class="nav-link px-2.5 py-1.5 rounded-full"><span class="sm:hidden">💡</span><span class="hidden sm:inline">Suggest</span></a>
         <a href="https://ko-fi.com/R2O022OXZT" target="_blank" rel="noopener"
-          class="sm:hidden px-2.5 py-1.5 rounded-full text-sm font-medium bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25 transition">
+          class="sm:hidden px-2.5 py-1.5 rounded-full text-sm font-medium bg-amber-500/15 text-amber-300 border border-amber-500/30 hover:bg-amber-500/25 transition">
           ♥
         </a>
         <span class="hidden sm:inline-block ml-1">
@@ -38,10 +63,17 @@
 
   <main id="app" class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8"></main>
 
-  <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-10 text-xs text-neutral-500 border-t border-white/10 mt-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 text-center">
+    <a href="https://ko-fi.com/R2O022OXZT" target="_blank" rel="noopener"
+      class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-amber-500 text-neutral-950 text-sm font-semibold hover:bg-amber-400 transition shadow-lg shadow-amber-500/20">
+      ♥ Support the page
+    </a>
+  </div>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-10 text-xs text-neutral-500 border-t border-white/10 mt-8">
     Demo app · Flight prices and availability are illustrative estimates, not live quotes · Cultural details are general guides — confirm exact dates and local customs before you travel.
     <br class="hidden sm:block" />
-    <span class="block sm:inline mt-1 sm:mt-0">Enjoying Globe &amp; Garland? <a href="https://ko-fi.com/R2O022OXZT" target="_blank" rel="noopener" class="text-rose-400 hover:underline">Support future development ♥</a></span>
+    <span class="block sm:inline mt-1 sm:mt-0">Enjoying Globe &amp; Garland? <a href="https://ko-fi.com/R2O022OXZT" target="_blank" rel="noopener" class="text-amber-400 hover:underline">Support future development ♥</a></span>
   </footer>
 
   <script type="module" src="js/app.js"></script>
