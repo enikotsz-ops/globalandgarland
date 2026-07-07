@@ -1827,7 +1827,7 @@ export const EVENTS = [
       "Dress and behave respectfully inside temple grounds — this is an active religious site, not just a photo backdrop.",
       "Arrive early to the parade route near Jogyesa; the closer streets fill in fast once the lanterns start moving."
     ],
-    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jogyesa_Lotus_Lantern_Festival.jpg", "credit": "Photo via Wikimedia Commons" },
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KOCIS_Korea_YeonDeungHoe_20130511_05_(8733836165).jpg", "credit": "Photo via Wikimedia Commons" },
     "reviews": [
       { "author": "Eun-ji L.", "rating": 5, "year": 2025, "comment": "The parade at night is stunning — the whole street glows with lanterns and the chanting adds a really moving atmosphere." },
       { "author": "Felix G.", "rating": 5, "year": 2024, "comment": "Made a lantern myself at a Jogyesa workshop the day before — small thing but made the parade feel personal." },
@@ -2043,7 +2043,7 @@ export const EVENTS = [
       "Book official council-sanctioned seating or arrive several hours early for a curbside spot on the final two or three nights; earlier nights are far less crowded.",
       "Watch for scalpers selling inflated tickets — book seating through the municipal council or a reputable operator instead."
     ],
-    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esala_Perahera_Kandy.jpg", "credit": "Photo via Wikimedia Commons" },
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esala_Perahera_(Procession)_2006,_Kandy,_Sri_Lanka.jpg", "credit": "Photo via Wikimedia Commons" },
     "reviews": [
       { "author": "Nadeeka W.", "rating": 5, "year": 2025, "comment": "The final night's procession is overwhelming in the best way — elephants, fire, drums, and thousands of us packed onto the sidewalks." },
       { "author": "Tom H.", "rating": 4, "year": 2024, "comment": "Go to one of the earlier nights if crowds worry you — still beautiful and dramatically less packed than the finale." },
@@ -2223,7 +2223,7 @@ export const EVENTS = [
       "Wear clothes you don't mind getting drenched and avoid anything valuable or delicate while out on festival streets.",
       "Political and social conditions in Myanmar can affect travel safety and festival scale — check current travel advisories before planning a trip."
     ],
-    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thingyan_water_festival_in_Yangon.jpg", "credit": "Photo via Wikimedia Commons" },
+    "image": { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thingyan_water_festival_2013_02.jpg", "credit": "Photo via Wikimedia Commons" },
     "reviews": [
       { "author": "Thura A.", "rating": 5, "year": 2025, "comment": "Total chaos in the best way — everyone in the street, from kids to grandparents, joining in the water fights together." },
       { "author": "Louise M.", "rating": 4, "year": 2024, "comment": "Loved it, but bring a dry bag for your phone — there is genuinely no staying dry once you're near a main street stage." },
