@@ -122,6 +122,13 @@ export function renderDiscover(root) {
     <div id="toolbar"></div>
     <div id="results-meta" class="text-sm text-neutral-400 mb-3"></div>
     <div id="event-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <div class="mt-10 rounded-2xl border border-amber-500/25 bg-amber-500/5 p-6 sm:p-8 text-center">
+      <div class="text-3xl mb-2">💡</div>
+      <h2 class="font-serif text-xl sm:text-2xl">Know a festival we're missing?</h2>
+      <p class="text-sm text-neutral-400 mt-2 max-w-lg mx-auto">The best celebrations are often the ones that aren't on every travel list. Tell us about a local tradition, rite, or festival worth the journey — we research every suggestion.</p>
+      <a href="#/suggest" class="inline-block mt-4 px-5 py-2.5 rounded-full bg-amber-500 text-neutral-950 text-sm font-semibold hover:bg-amber-400 transition">Suggest a festival</a>
+    </div>
   `;
 
   const toolbar = root.querySelector("#toolbar");

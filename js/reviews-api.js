@@ -53,3 +53,21 @@ export async function submitReview(eventId, { author, rating, comment, visitedYe
   }
   return { ok: true };
 }
+
+export async function submitSuggestion({ festivalName, location, dateInfo, description, submitterName }) {
+  const client = await getClient();
+  if (!client) {
+    return { ok: false, error: "Suggestions aren't set up yet — check back soon." };
+  }
+  const { error } = await client.from("suggestions").insert({
+    festival_name: festivalName,
+    location,
+    date_info: dateInfo || null,
+    description,
+    submitter_name: submitterName || null,
+  });
+  if (error) {
+    return { ok: false, error: error.message };
+  }
+  return { ok: true };
+}

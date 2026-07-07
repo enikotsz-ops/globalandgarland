@@ -1,6 +1,7 @@
 import { renderDiscover } from "./views/discover.js";
 import { renderDetail } from "./views/detail.js";
 import { renderCompare } from "./views/compare.js";
+import { renderSuggest } from "./views/suggest.js";
 import { getCompareIds } from "./utils.js";
 
 const appEl = document.getElementById("app");
@@ -22,7 +23,8 @@ function updateActiveNav(route) {
   document.querySelectorAll(".nav-link").forEach((link) => {
     const isActive =
       (route.name === "discover" && link.dataset.nav === "discover") ||
-      (route.name === "compare" && link.dataset.nav === "compare");
+      (route.name === "compare" && link.dataset.nav === "compare") ||
+      (route.name === "suggest" && link.dataset.nav === "suggest");
     link.classList.toggle("active", isActive);
   });
 }
@@ -33,6 +35,7 @@ function parseHash() {
   if (!path) return { name: "discover" };
   if (path === "event" && id) return { name: "detail", id };
   if (path === "compare") return { name: "compare" };
+  if (path === "suggest") return { name: "suggest" };
   return { name: "discover" };
 }
 
@@ -45,6 +48,8 @@ function render() {
     renderDetail(appEl, route.id);
   } else if (route.name === "compare") {
     renderCompare(appEl);
+  } else if (route.name === "suggest") {
+    renderSuggest(appEl);
   } else {
     renderDiscover(appEl);
   }
