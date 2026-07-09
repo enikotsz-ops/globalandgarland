@@ -13,15 +13,18 @@ function factPill(label, value, extraClass = "") {
   </div>`;
 }
 
-function reviewCardHtml(review) {
+function reviewCardHtml(review, isSample = false) {
   const initials = review.author.split(" ").map((p) => p[0]).join("").slice(0, 2).toUpperCase();
+  const sampleBadge = isSample
+    ? `<span class="ml-1.5 text-[10px] uppercase tracking-wide px-1.5 py-0.5 rounded bg-white/10 text-neutral-400 align-middle" title="An illustrative example written by our editors - not a visitor submission">Sample</span>`
+    : "";
   return `
   <div class="rounded-xl border border-white/10 bg-white/[0.03] p-4">
     <div class="flex items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
-        <div class="w-8 h-8 rounded-full bg-fuchsia-500/20 text-fuchsia-200 flex items-center justify-center text-xs font-semibold">${initials}</div>
+        <div class="w-8 h-8 rounded-full ${isSample ? "bg-white/10 text-neutral-300" : "bg-fuchsia-500/20 text-fuchsia-200"} flex items-center justify-center text-xs font-semibold">${initials}</div>
         <div>
-          <div class="text-sm font-medium">${escapeHtml(review.author)}</div>
+          <div class="text-sm font-medium">${escapeHtml(review.author)}${sampleBadge}</div>
           <div class="text-[11px] text-neutral-500">Visited ${review.year}</div>
         </div>
       </div>
@@ -106,17 +109,18 @@ export function renderDetail(root, id) {
     </section>
 
     <section id="reviews-section" class="mt-12 scroll-mt-20">
-      <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+      <div class="flex items-center justify-between mb-1 flex-wrap gap-2">
         <h2 class="font-serif text-2xl">Traveler reviews</h2>
         <div id="reviews-summary" class="flex items-center gap-2">
           ${rating ? `${starsHtml(rating)}<span class="text-sm text-neutral-400">${rating} average · ${event.reviews.length} reviews</span>` : ""}
         </div>
       </div>
+      <p class="text-xs text-neutral-500 mb-4">Reviews marked "Sample" are illustrative examples written by our editors. Unmarked reviews are real visitor submissions.</p>
 
       <div id="review-form-wrap" class="mb-6 rounded-xl border border-white/10 bg-white/[0.03] p-4"></div>
 
       <div id="reviews-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        ${event.reviews.map(reviewCardHtml).join("")}
+        ${event.reviews.map((r) => reviewCardHtml(r, true)).join("")}
       </div>
     </section>
   `;
@@ -228,6 +232,10 @@ async function loadRealReviews(root, event) {
 
   const list = root.querySelector("#reviews-list");
   const summary = root.querySelector("#reviews-summary");
-  if (list) list.innerHTML = combined.map(reviewCardHtml).join("");
+  if (list) {
+    list.innerHTML =
+      realReviews.map((r) => reviewCardHtml(r, false)).join("") +
+      event.reviews.map((r) => reviewCardHtml(r, true)).join("");
+  }
   if (summary) summary.innerHTML = `${starsHtml(avg)}<span class="text-sm text-neutral-400">${avg} average · ${combined.length} reviews</span>`;
 }

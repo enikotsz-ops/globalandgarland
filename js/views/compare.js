@@ -84,7 +84,7 @@ export function renderCompare(root) {
         } },
       { label: "Top review", cell: (e) => {
           const top = [...e.reviews].sort((a, b) => b.rating - a.rating)[0];
-          return top ? `<p class="text-xs text-neutral-400 italic leading-snug">"${escapeHtml(top.comment)}"</p><p class="text-[11px] text-neutral-600 mt-1">- ${escapeHtml(top.author)}</p>` : "";
+          return top ? `<p class="text-xs text-neutral-400 italic leading-snug">"${escapeHtml(top.comment)}"</p><p class="text-[11px] text-neutral-600 mt-1">- ${escapeHtml(top.author)} <span class="uppercase tracking-wide">(sample)</span></p>` : "";
         } },
     ];
 
